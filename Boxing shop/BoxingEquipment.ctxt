@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=BoxingEquipment
+comment1.params=
+comment1.target=BoxingEquipment()
+comment10.params=stock
+comment10.target=void\ setStock(int)
+comment11.params=quantity
+comment11.target=void\ minusStock(int)
+comment12.params=
+comment12.target=java.lang.String\ toString()
+comment2.params=price\ colour\ product\ stock
+comment2.target=BoxingEquipment(double,\ java.lang.String,\ java.lang.String,\ int)
+comment3.params=
+comment3.target=double\ getPrice()
+comment4.params=
+comment4.target=java.lang.String\ getColour()
+comment5.params=
+comment5.target=java.lang.String\ getProduct()
+comment6.params=
+comment6.target=int\ getStock()
+comment7.params=Price
+comment7.target=void\ setPrice(double)
+comment8.params=colour
+comment8.target=void\ setColour(java.lang.String)
+comment9.params=product
+comment9.target=void\ setProduct(java.lang.String)
+numComments=13

@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=PunchingBags
+comment1.params=
+comment1.target=PunchingBags()
+comment2.params=price\ colour\ product\ stock\ bagHeight\ bagWeight
+comment2.target=PunchingBags(double,\ java.lang.String,\ java.lang.String,\ int,\ int,\ int)
+comment3.params=
+comment3.target=int\ getBagHeight()
+comment4.params=
+comment4.target=int\ getBagWeight()
+comment5.params=bagHeight
+comment5.target=void\ setBagHeight(int)
+comment6.params=bagWeight
+comment6.target=void\ setBagWeight(int)
+comment7.params=
+comment7.target=java.lang.String\ toString()
+numComments=8
